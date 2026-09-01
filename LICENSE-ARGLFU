@@ -10,7 +10,9 @@ Version 2 – 2026
 "Modification": Any alteration, transformation, or derivative work based on the original source code.
 
 2. Usage and Distribution
-The Work may be freely used and distributed for non-commercial purposes at no cost.
+The Work may be freely used and distributed, including for commercial and enterprise purposes, at no cost.
+
+Commercial use is permitted, including use within proprietary products, internal company tools, and client deliverables, provided the restrictions in Section 4 are respected.
 
 Distribution is permitted only in its original, unmodified form. You may share the files, but you must not alter them.
 
@@ -19,10 +21,12 @@ No Derivatives: You are not permitted to modify, adapt, build upon, or merge The
 
 Any attempt to modify the source code without prior permission will result in the immediate termination of your rights under this license.
 
-4. Commercial Restriction and Monetization
-Prohibition of Sale: It is strictly forbidden to sell, rent, or monetize The Work (or any part of it) under any circumstances.
+4. Commercial Use and Restrictions
+Permitted Commercial Use: You may use The Work in commercial products, enterprise applications, SaaS platforms, client projects, and internal business tools without restriction.
 
-The Work must remain free of charge for the end-user. Commercial use of any kind is prohibited unless a separate commercial agreement is signed with the Licensor.
+Prohibition of Resale: It is strictly forbidden to sell, rent, sublicense, or distribute The Work (or any part of it) as a standalone product, library, or competing offering without express written authorization from ALRI Group.
+
+In summary: You may freely use The Work to build commercial products and services, but you may not sell The Work itself.
 
 5. Disclaimer of Liability (No Warranty)
 THE WORK IS PROVIDED "AS IS". ALRI Group shall not be held liable for any damages, data loss, technical failures, or legal issues arising from the use or misuse of the project. The user assumes all risks associated with the execution of this software.
