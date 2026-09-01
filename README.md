@@ -32,16 +32,17 @@ We provide four distinct licensing models to balance developer freedom with inst
 
 ### 2. ARGLP (Permissive)
 *Designed for Open Source and collaborative projects.*
-- **Permissions:** Usage, distribution, and modifications are entirely free for non-commercial use.
+- **Permissions:** Free to use, distribute, and modify for commercial and enterprise purposes (SaaS, internal tools, client products).
 - **Attribution:** Any modification must clearly state: "Modification based on original work by [@ALRI GROUP](https://github.com/alrigroup/)".
 - **Share-Alike:** Modified projects **must** remain under the ARGLP license.
-- **Restriction:** Selling or monetizing the work is strictly prohibited without express authorization.
+- **Restriction:** Selling or redistributing The Work itself as a standalone product is prohibited without express authorization.
 
 ### 3. ARGLFU (Free to Use)
 *Designed for public utilities and standalone tools.*
-- **Permissions:** Free to use and distribute, provided the code remains in its original state.
+- **Permissions:** Free to use and distribute for commercial and enterprise purposes, provided the code remains in its original state.
 - **Integrity:** Modifying or adapting the code is strictly prohibited without prior authorization from the group.
 - **Safety:** Ensures end-users receive the official and secure version verified by [ALRI Group](https://github.com/alrigroup/).
+- **Restriction:** Selling or redistributing The Work itself as a standalone product is prohibited without express authorization.
 
 ### 4. ARGLR (Reserved)
 *Designed for premium, internal, or contracted software.*
