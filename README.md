@@ -9,6 +9,8 @@ Welcome to the official licensing hub of [ALRI Group](https://alrigroup.com) ([G
 
 ---
 
+> **Company:** ALRI Group | **Division:** ALRI Development | **Team:** Core Infrastructure | **Lead:** @alexsanderalri | **License:** ARGLP
+
 ## 📋 Licenses Overview
 
 We provide four distinct licensing models to balance developer freedom with institutional security:
