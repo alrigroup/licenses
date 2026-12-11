@@ -5,10 +5,10 @@ ALRI-OPEN-RESPONSIBILITY 1
 
 repository: licenses
 company: ALRI Group
-division: ALRI Development
+division: ALRI GROUP
 license: ARGLP
 
-team: core-infrastructure
-team-name: Core Infrastructure
+team: alri-legal
+team-name: ALRI Legal
 lead: @alexsanderalri
 maintainers: @alexsanderalri

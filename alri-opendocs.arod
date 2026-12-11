@@ -3,8 +3,8 @@
   "metadata": {
     "repository": "licenses",
     "title": "⚖️ ARGL - ALRI GROUP Licenses",
-    "division": "ALRI Development",
-    "team": "Core Infrastructure",
+    "division": "ALRI GROUP",
+    "team": "ALRI Legal",
     "version": "2.0.0",
     "license": "ARGLP",
     "status": "stable",
@@ -200,7 +200,7 @@
     "docs_updated_at": "2026-12-11T01:01:59.000Z",
     "ownership": {
       "path": "alri-responsibility.arord",
-      "sha256": "3151879738cab2bb913d6e306744354002afb5cbe40c64152e9afd5df5a8c8b9"
+      "sha256": "338dfdc68cc03384f425b9b32e5727235dc06bd9d5c02d682771ece5ddbfc630"
     }
   }
 }
