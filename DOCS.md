@@ -56,4 +56,4 @@ link to it. A project that changes license must update both in the same commit.
 
 - Website: https://alrigroup.com
 - Organization: https://github.com/alrigroup
-- Security and licensing requests: security@alrigroup.com
+- Security and licensing requests: contact@alrigroup.com
