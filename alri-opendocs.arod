@@ -8,7 +8,7 @@
     "version": "2.0.0",
     "license": "ARGLP",
     "status": "stable",
-    "updated_at": "2026-12-10T22:45:07.000Z",
+    "updated_at": "2026-12-11T01:01:59.000Z",
     "tags": [],
     "description": "Welcome to the official licensing hub of ALRI Group (GitHub). This repository defines the usage, modification, and distribution guidelines for all software and projects managed by the group.",
     "lead": "alexsanderalri"
@@ -196,8 +196,8 @@
     }
   ],
   "source": {
-    "docs_ref": "08a823758f9faeaceb60db17331ef6876071ac5a",
-    "docs_updated_at": "2026-12-10T22:45:07.000Z",
+    "docs_ref": "30fd8662e3b8fd667904ef33c2e6ec41323f6227",
+    "docs_updated_at": "2026-12-11T01:01:59.000Z",
     "ownership": {
       "path": "alri-responsibility.arord",
       "sha256": "3151879738cab2bb913d6e306744354002afb5cbe40c64152e9afd5df5a8c8b9"
